@@ -1,0 +1,1 @@
+This wiki is generated from docs/guide in the repository by a workflow. It will be replaced on the next sync.
